@@ -2,11 +2,11 @@
 <!DOCTYPE html>
 
 
-<html lang="en" data-content_root="./" >
+<html lang="id" data-content_root="./" >
 
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Search - PSD (Proyek Sains Data)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>Pencarian - PSD (Proyek Sains Data)</title>
   
   
   
@@ -35,6 +35,7 @@
     <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css?v=8cd3d715" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="_static/custom.css?v=265e3663" />
   
   <!-- So that users can add custom icons -->
   <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
@@ -42,16 +43,17 @@
   <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
 <link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
-    <script src="_static/documentation_options.js?v=9eb32ce0"></script>
+    <script src="_static/documentation_options.js?v=56c543bd"></script>
     <script src="_static/doctools.js?v=9a2dae69"></script>
     <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="_static/copybutton.js?v=f281be69"></script>
     <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
-    <script>let toggleHintShow = 'Click to show';</script>
-    <script>let toggleHintHide = 'Click to hide';</script>
+    <script>let toggleHintShow = 'Klik untuk menampilkan';</script>
+    <script>let toggleHintHide = 'Klik untuk menyembunyikan';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
     <script src="_static/togglebutton.js?v=b8b12719"></script>
+    <script src="_static/translations.js?v=2cbafe98"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script src="_static/design-tabs.js?v=f930bc37"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
@@ -63,10 +65,10 @@
   <script src="_static/searchtools.js"></script>
   <script src="_static/language_data.js"></script>
   <script src="searchindex.js"></script>
-    <link rel="index" title="Index" href="genindex.html" />
-    <link rel="search" title="Search" href="#" />
+    <link rel="index" title="Indeks" href="genindex.html" />
+    <link rel="search" title="Pencarian" href="#" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:language" content="id"/>
   <meta name="docsearch:version" content="" />
   
     
@@ -125,9 +127,9 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Pencarian" aria-label="Pencarian" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
- <span class="search-button__default-text">Search</span>
+ <span class="search-button__default-text">Pencarian</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
@@ -140,9 +142,9 @@
   
     <div class="navbar-persistent--mobile">
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Pencarian" aria-label="Pencarian" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
- <span class="search-button__default-text">Search</span>
+ <span class="search-button__default-text">Pencarian</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
@@ -198,9 +200,9 @@
 </a></div>
         <div class="sidebar-primary-item">
 
-<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn search-button-field search-button__button pst-js-only" title="Pencarian" aria-label="Pencarian" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
- <span class="search-button__default-text">Search</span>
+ <span class="search-button__default-text">Pencarian</span>
  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
@@ -209,16 +211,36 @@
         <ul class="nav bd-sidenav bd-sidenav__home-link">
             <li class="toctree-l1">
                 <a class="reference internal" href="intro.html">
-                    Biodata Diri
+                    Proyek Sains Data (PSD)
                 </a>
             </li>
         </ul>
-        <ul class="nav bd-sidenav">
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Analisis Atmosfer dan Lahan</span></p>
+<ul class="nav bd-sidenav">
 <li class="toctree-l1 has-children"><a class="reference internal" href="atmosfer.html">PSD — Proyek Sains Data</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="business_understanding.html">Business Understanding</a></li>
 <li class="toctree-l2"><a class="reference internal" href="data_understanding.html">Data Understanding</a></li>
 </ul>
 </details></li>
+<li class="toctree-l1"><a class="reference internal" href="Analisis_TimeSeries_PCA_KMeans.html">Analisis Time Series, Ekstraksi Fitur, PCA, dan K-Means Clustering</a></li>
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="toctree-l1"><a class="reference internal" href="Analisis_Clustering_dan_Klasifikasi.html">Clustering dan Klasifikasi</a></li>
+
+<li class="toctree-l1"><a class="reference internal" href="UTS.html">SIG Klasifikasi Tutupan Lahan Jawa Timur</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Materi Pendukung</span></p>
+<ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="PostgreSQL-Aiven.html">Laporan Tugas Lanjutan PSD — PostgreSQL Aiven, KNIME, dan Statistik Data</a></li>
 
 
@@ -239,22 +261,21 @@
 
 
 <li class="toctree-l1"><a class="reference internal" href="contoh_perhitungan_statistik.html">Contoh Perhitungan Statistik – PSD</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Analisis_TimeSeries_PCA_KMeans.html">Analisis Time Series, Ekstraksi Fitur, PCA, dan K-Means Clustering</a></li>
-
-
-
-
-
-
-
-
-
-
-
-
-<li class="toctree-l1"><a class="reference internal" href="Analisis_Clustering_dan_Klasifikasi.html">Clustering dan Klasifikasi</a></li>
-
-<li class="toctree-l1"><a class="reference internal" href="UTS.html">SIG Klasifikasi Tutupan Lahan Jawa Timur</a></li>
+</ul>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Proyek Klasifikasi Tambahan</span></p>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="proyek_klasifikasi_audio.html">Klasifikasi Audio Berisik dan Non-berisik</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="proyek_klasifikasi_audio_business_understanding.html">Business Understanding — Klasifikasi Audio</a></li>
+<li class="toctree-l2"><a class="reference internal" href="proyek_klasifikasi_audio_data_understanding.html">Data Understanding — Klasifikasi Audio</a></li>
+<li class="toctree-l2"><a class="reference internal" href="proyek_klasifikasi_audio_proses.html">Proses dan Hasil Klasifikasi Audio</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="proyek_klasifikasi_citra_sepatu.html">Klasifikasi Kerapian Citra Sepatu</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="proyek_klasifikasi_citra_sepatu_business_understanding.html">Business Understanding — Klasifikasi Kerapian Citra Sepatu</a></li>
+<li class="toctree-l2"><a class="reference internal" href="proyek_klasifikasi_citra_sepatu_data_understanding.html">Data Understanding — Klasifikasi Kerapian Citra Sepatu</a></li>
+<li class="toctree-l2"><a class="reference internal" href="proyek_klasifikasi_citra_sepatu_proses.html">Proses dan Hasil Klasifikasi Kerapian Citra Sepatu</a></li>
+</ul>
+</details></li>
 </ul>
 
     </div>
@@ -305,7 +326,7 @@
 
 <a href="https://github.com/GREED2308/PSD" target="_blank"
    class="btn btn-sm btn-source-repository-button"
-   title="Source repository"
+   title="Repositori sumber"
    data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
   
@@ -321,7 +342,7 @@
 
 <button onclick="toggleFullScreen()"
   class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
-  title="Fullscreen mode"
+  title="Mode layar penuh"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
   
@@ -341,7 +362,7 @@
 </button>
 
 
-<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Pencarian" aria-label="Pencarian" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
 </button>
 
@@ -354,10 +375,10 @@
               
               
   <div class="bd-search-container">
-    <h1>Search</h1>
+    <h1>Pencarian</h1>
     <noscript>
       <div class="admonition error">
-        <p class="admonition-title">Error</p>
+        <p class="admonition-title">Kesalahan</p>
         <p>Please activate JavaScript to enable the search functionality.</p>
       </div>
     </noscript>
@@ -412,7 +433,7 @@
   <div class="footer-item">
     
 <p class="component-author">
-By Verdi Setyawan Ardiansyah Putra
+Oleh Verdi Setyawan Ardiansyah Putra
 </p>
 
   </div>
