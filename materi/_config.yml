@@ -6,6 +6,9 @@ author: Verdi Setyawan Ardiansyah Putra
 copyright: "2026"
 logo: logo.png
 
+# Publish only pages included in _toc.yml.
+only_build_toc_files: true
+
 # Force re-execution of notebooks on each build.
 # See https://jupyterbook.org/content/execute.html
 execute:
@@ -31,5 +34,9 @@ repository:
 html:
   use_issues_button: false
   use_repository_button: true
-  extra_css:
-    - custom.css
+
+sphinx:
+  config:
+    html_css_files:
+      - custom.css
+    language: id

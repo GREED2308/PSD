@@ -3,13 +3,29 @@
 
 format: jb-book
 root: intro
-chapters:
-- file: atmosfer
-  sections:
-  - file: business_understanding
-  - file: data_understanding
-- file: PostgreSQL-Aiven
-- file: contoh_perhitungan_statistik
-- file: Analisis_TimeSeries_PCA_KMeans
-- file: Analisis_Clustering_dan_Klasifikasi
-- file: UTS
+parts:
+- caption: Analisis Atmosfer dan Lahan
+  chapters:
+  - file: atmosfer
+    sections:
+    - file: business_understanding
+    - file: data_understanding
+  - file: Analisis_TimeSeries_PCA_KMeans
+  - file: Analisis_Clustering_dan_Klasifikasi
+  - file: UTS
+- caption: Materi Pendukung
+  chapters:
+  - file: PostgreSQL-Aiven
+  - file: contoh_perhitungan_statistik
+- caption: Proyek Klasifikasi Tambahan
+  chapters:
+  - file: proyek_klasifikasi_audio
+    sections:
+    - file: proyek_klasifikasi_audio_business_understanding
+    - file: proyek_klasifikasi_audio_data_understanding
+    - file: proyek_klasifikasi_audio_proses
+  - file: proyek_klasifikasi_citra_sepatu
+    sections:
+    - file: proyek_klasifikasi_citra_sepatu_business_understanding
+    - file: proyek_klasifikasi_citra_sepatu_data_understanding
+    - file: proyek_klasifikasi_citra_sepatu_proses

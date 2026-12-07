@@ -1,0 +1,138 @@
+:root {
+  --pst-color-primary: #0f766e;
+  --pst-color-secondary: #2563eb;
+  --psd-ink: var(--pst-color-text-base);
+  --psd-muted: var(--pst-color-text-muted);
+  --psd-border: var(--pst-color-border);
+  --psd-surface: var(--pst-color-surface);
+  --psd-soft: var(--pst-color-table-row-zebra-low-bg);
+}
+
+html[data-theme="dark"] {
+  --pst-color-primary: #5eead4;
+  --pst-color-secondary: #93c5fd;
+}
+
+body {
+  color: var(--pst-color-text-base);
+  line-height: 1.7;
+}
+
+.bd-header {
+  border-bottom: 1px solid var(--psd-border);
+  box-shadow: 0 2px 12px rgb(23 43 58 / 5%);
+}
+
+.bd-header .navbar-brand img {
+  max-height: 30px;
+  width: auto;
+}
+
+.bd-sidebar-primary {
+  border-right: 1px solid var(--psd-border);
+}
+
+.bd-article-container {
+  max-width: 1000px;
+}
+
+.bd-article {
+  line-height: 1.75;
+}
+
+.bd-article h1,
+.bd-article h2,
+.bd-article h3 {
+  color: var(--psd-ink);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.bd-article h2 {
+  margin-top: 2.5rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--psd-border);
+}
+
+.bd-article a:not(.headerlink) {
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1px;
+}
+
+.cell {
+  margin: 1.5rem 0;
+}
+
+.cell_input {
+  overflow-x: auto;
+  border: 1px solid var(--psd-border);
+  border-radius: 0.75rem;
+  background: var(--psd-soft);
+}
+
+.cell_input pre {
+  margin: 0;
+  padding: 1rem 1.15rem;
+  background: transparent;
+}
+
+.cell_output {
+  overflow-x: auto;
+  padding: 0.75rem 0.25rem 0;
+}
+
+.cell_output table,
+.output table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+}
+
+.cell_output th,
+.cell_output td,
+.output th,
+.output td {
+  padding: 0.55rem 0.8rem;
+  border: 1px solid var(--psd-border);
+}
+
+.cell_output th,
+.output th {
+  background: var(--psd-soft);
+}
+
+.cell_output img,
+.cell_output svg,
+.output img,
+.output svg,
+.output iframe {
+  max-width: 100%;
+}
+
+.cell_output img,
+.output img,
+.output svg {
+  height: auto;
+}
+
+.admonition,
+div.admonition {
+  border-radius: 0.75rem;
+  box-shadow: none;
+}
+
+@media (max-width: 767px) {
+  .bd-article h2 {
+    margin-top: 2rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
