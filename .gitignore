@@ -20,3 +20,13 @@ data/raw/
 
 # Arsip ZIP tidak perlu di-upload
 *.zip
+
+# Hasil build Jupyter Book
+/materi/_build/
+
+# Salinan proyek terpisah dan hasil lokal, bukan sumber PSD utama
+/clasifikation_image/
+/PSD_Audio_Classification_Project/
+/PSD_Audio_Deployment_Package/
+/hasil_rms/
+/rms.py
